@@ -1,0 +1,47 @@
+# Local datasets, extracts and generated artifacts
+data/
+private/
+outputs/
+exports/
+*zippto_night_owl*/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.jsonl
+cost_sheet.json
+*.pbix
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.duckdb*
+*.db
+*.sqlite*
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets/
+credentials*.json
+secrets*.json
+*.pem
+*.key
+*.pfx
+
+# Python and local tools
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
