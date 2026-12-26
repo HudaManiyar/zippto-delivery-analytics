@@ -1,4 +1,4 @@
-# M4 | Free night delivery · Initial readout
+# M4 | Free night delivery experiment
 
 **Free delivery increased order frequency, but the lost fees outweighed the additional demand during the eight weeks observed.** The free-delivery arm generated ₹12.48 less contribution per assigned customer before fixed store costs. The evidence does not support expanding the blanket waiver on that measure alone.
 
