@@ -36,4 +36,20 @@ Use the M2 revenue rule and subtract rider and packaging expenses. The scheduled
 
 ## Checks and limitations
 
-The [executed notebook](../notebooks/05_experiment_analysis.ipynb) uses large-sample two-sided tests and 95% intervals at the customer level. AOV uses a ratio of totals with customer-level delta-method uncertainty. Weekly changes are paired within customers. Secondary comparisons are exploratory and unadjusted for multiple tests. Shared capacity could create dependence between customers. The analysis covers night purchases only and does not estimate daytime substitution or long-term retention.
+The [executed notebook](../notebooks/05_experiment_analysis.ipynb) uses large-sample two-sided tests and 95% intervals at the customer level. AOV uses a ratio of totals with customer-level delta-method uncertainty. Weekly changes are paired within customers. Secondary comparisons are exploratory and unadjusted for multiple tests. Shared capacity could create dependence between customers. The primary analysis covers night purchases. The additional checks below are exploratory. Eight weeks cannot establish long-term retention.
+
+## Additional checks and pricing scenarios
+
+Before launch, 86.82% of the free group and 85.77% of control had bought something (standardized gap 0.031, p = 0.0017). Giving both arms the same share of prior buyers barely changed the gaps. The adjusted estimates were +0.0965 night orders and -INR 12.50 per assigned customer before store costs.
+
+The waiver changed daytime orders by +0.033 per assigned customer (95% interval -0.026 to +0.091). Day and night together yielded INR 7.47 less per assigned customer before fixed costs (95% interval -13.77 to -1.16). These estimates concern the waiver. The launch itself was never randomized.
+
+At the observed 56-night schedule, applying each arm's average night contribution to all 42,000 customers and subtracting the store bill once gives the following eight-week estimates.
+
+| Night pricing | Contribution (INR) | Approximate 95% interval |
+|---|---:|---:|
+| Actual mixed fees | -631,513 | Observed |
+| Everyone pays | -368,266 | -424,489 to -312,042 |
+| Everyone gets free delivery | -892,316 | -934,813 to -849,818 |
+
+Restoring fees alone may leave a loss. With regular fees, Bengaluru projects positive, Mumbai is near break-even and Hyderabad and Gurugram remain negative. See notebook sections 8-11 for city estimates, uncertainty and assumptions. The projections assume stable behaviour and fixed capacity. They do not estimate savings from closing stores.

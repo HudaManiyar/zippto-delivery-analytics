@@ -45,3 +45,8 @@ __pycache__/
 .idea/
 Thumbs.db
 .DS_Store
+
+# Reviewed dashboard summaries only
+!dashboard/aggregates/summary.parquet
+!dashboard/aggregates/hourly.parquet
+!dashboard/aggregates/sizes.parquet
